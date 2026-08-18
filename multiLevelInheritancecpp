@@ -1,0 +1,27 @@
+#include<iostream>
+using namespace std;
+class A{
+    public:
+    void getA(){
+        cout<<"This is a class A"<<endl;
+
+    }
+};
+class B : public A{
+    public:
+    void getB(){
+        cout<<"This is a class B "<<endl;
+    }
+};
+class C : public B{
+    public:
+    void getC(){
+    cout<<"This is a class C "<<endl;
+}
+};
+int main(){
+    C s1;
+    s1.getA();
+    s1.getB();
+    s1.getC();
+}
